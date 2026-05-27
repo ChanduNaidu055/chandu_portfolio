@@ -1,0 +1,186 @@
+.about-section {
+  padding: 2rem 4rem 4rem 4rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  animation: slideUpFade 1s ease-out forwards;
+}
+
+.section-title {
+  font-size: 2.7rem;
+  font-family: 'Roboto';
+  margin-bottom: 2.0rem;
+  color: var(--text-primary);
+  letter-spacing: 1px;
+}
+
+.bento-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.bento-card {
+  background: var(--card-bg);
+  border: 1px solid rgba(100, 255, 218, 0.05);
+  border-radius: 12px;
+  padding: 2rem;
+  transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+.bento-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(100, 255, 218, 0.2);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.bento-card h3 {
+  font-size: 1.3rem;
+  color: var(--accent-color);
+  margin-bottom: 1.2rem;
+  font-weight: 600;
+}
+
+.card-main {
+  grid-column: span 2;
+}
+
+.card-main p {
+  color: var(--text-secondary);
+  line-height: 1.7;
+  font-size: 1.05rem;
+}
+
+.card-core-skills {
+  grid-column: span 2;
+}
+
+.card-ai {
+  background: linear-gradient(135deg, #112240 0%, #0c333a 100%);
+  border: 1px solid rgba(100, 255, 218, 0.15);
+}
+
+.card-ai p {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--text-secondary);
+}
+
+.skills-icon-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.8rem;
+}
+
+.skills-icon-grid.compact {
+  grid-template-columns: 1fr;
+  gap: 0.6rem;
+}
+
+.skill-tag {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: rgba(10, 10, 10, 0.3);
+  padding: 0.6rem 1rem;
+  border-radius: 6px;
+  font-family: monospace;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  border: 1px solid transparent;
+  transition: all 0.2s ease;
+}
+
+.skill-tag svg {
+  color: var(--accent-color);
+  font-size: 1.1rem;
+}
+
+.skill-tag:hover {
+  color: var(--text-primary);
+  background: rgba(100, 255, 218, 0.05);
+  border-color: rgba(100, 255, 218, 0.1);
+}
+
+.about-social-links {
+  display: flex;
+  gap: 1.2rem;
+  margin-top: 1.5rem;
+}
+
+.about-social-links a {
+  font-size: 1.4rem;
+  color: var(--text-secondary);
+  transition: all 0.3s ease;
+}
+
+.about-social-links a:hover {
+  color: var(--accent-color);
+  transform: translateY(-3px);
+}
+
+.accent-icon {
+  font-size: 2rem;
+  color: var(--accent-color);
+  margin-bottom: 0.5rem;
+}
+
+.edu-details h4 {
+  font-size: 1.1rem;
+  color: var(--text-primary);
+  margin-bottom: 0.3rem;
+}
+
+.edu-meta {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  margin-bottom: 1rem;
+}
+
+.cgpa-badge {
+  display: inline-block;
+  background: rgba(100, 255, 218, 0.1);
+  color: var(--accent-color);
+  padding: 0.4rem 0.8rem;
+  border-radius: 4px;
+  font-weight: bold;
+  font-family: monospace;
+}
+
+.card-soft ul {
+  list-style: none;
+}
+
+.card-soft li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  color: var(--text-secondary);
+  margin-bottom: 0.8rem;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+.bullet-icon {
+  color: var(--accent-color);
+  margin-top: 3px;
+  flex-shrink: 0;
+}
+
+.ai-stars {
+  display: flex;
+  gap: 10px;
+  font-size: 1.5rem;
+  color: var(--accent-color);
+  margin-bottom: 1rem;
+}
+
+@media (max-width: 900px) {
+  .bento-grid {
+    grid-template-columns: 1fr;
+  }
+  .card-main, .card-core-skills {
+    grid-column: span 1;
+  }
+}
